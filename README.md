@@ -16,3 +16,6 @@ op5:https://github.com/user-attachments/assets/157533a7-8873-49b5-bfad-64b240521
 op6:https://github.com/user-attachments/assets/3ddf1de7-df92-4baa-a3e7-3db0fdb8a1dc
 
 
+Deploy link:https://student-mark-management-fa2w.onrender.com?utm_source=chatgpt.com
+
+
