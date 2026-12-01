@@ -1,6 +1,5 @@
 target/
-.classpath
-.project
-.settings/
-.idea/
 .DS_Store
+.idea/
+*.iml
+.env
