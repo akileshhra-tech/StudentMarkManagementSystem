@@ -8,6 +8,4 @@
 
 <img width="1280" height="832" alt="image5" src="https://github.com/user-attachments/assets/cf261069-2c79-4280-9363-872dfe9b56d1" />
 
-Deploy link:https://student-mark-management-fa2w.onrender.com?utm_source=chatgpt.com
-
 
