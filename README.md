@@ -124,7 +124,7 @@ Note: These endpoint paths should be checked against the actual controller imple
 
 ## 8. Live Demo
 
-**Deployed Application:** Add your Render application URL after deployment.
+**Deployed Application:** https://student-mark-management-fa2w.onrender.com?utm_source=chatgpt.com
 
 **GitHub Repository:** https://github.com/akileshhra-tech/StudentMarkManagementSystem
 
