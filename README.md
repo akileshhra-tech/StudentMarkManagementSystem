@@ -170,7 +170,7 @@ Add your actual screenshots inside the `screenshots/` folder.
 
 
 
-
+## Add Student
 <img width="1280" height="832" alt="image1" src="https://github.com/user-attachments/assets/2cec180c-eae4-4f53-9866-ba771f0b4169" />
 
 <img width="1280" height="832" alt="image2" src="https://github.com/user-attachments/assets/c1984588-1e83-4323-9db5-49624ac151d4" />
